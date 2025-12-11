@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Hub Registration</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #f8ffae, #43c6ac);
+            color: #222;
+            margin: 0;
+            padding: 0;
+        }
+        .form-container {
+            max-width: 420px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 0 16px #43c6ac88;
+            padding: 36px 28px;
+        }
+        #form-title {
+            color: #43c6ac;
+            text-align: center;
+            margin-bottom: 28px;
+        }
+        .form-field {
+            margin-bottom: 20px;
+        }
+        .form-field label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+        }
+        .form-field input[type="text"],
+        .form-field input[type="email"],
+        .form-field input[type="password"],
+        .form-field input[type="tel"],
+        .form-field select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #43c6ac;
+            border-radius: 6px;
+            font-size: 1em;
+            background: #f7faff;
+        }
+        .submit-button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #43c6ac;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-top: 10px;
+        }
+        .submit-button:hover {
+            background-color: #2e8b8b;
+        }
+        .form-message {
+            text-align: center;
+            color: #43c6ac;
+            font-weight: bold;
+            margin-top: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2 id="form-title">Register for Digital Hub</h2>
+        <form id="registration-form">
+            <div class="form-field">
+                <label for="reg-name">Name:</label>
+                <input type="text" id="reg-name" name="name" required>
+            </div>
+            <div class="form-field">
+                <label for="reg-email">Email:</label>
+                <input type="email" id="reg-email" name="email" required>
+            </div>
+            <div class="form-field">
+                <label for="reg-password">Password:</label>
+                <input type="password" id="reg-password" name="password" required>
+            </div>
+            <div class="form-field">
+                <label for="reg-phone">Phone:</label>
+                <input type="tel" id="reg-phone" name="phone">
+            </div>
+            <div class="form-field">
+                <label for="reg-role">Role:</label>
+                <select id="reg-role" name="role" required>
+                    <option value="">Select Role</option>
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                    <option value="moderator">Moderator</option>
+                </select>
+            </div>
+            <div class="form-field" id="terms-field" style="color: #666; font-size: 14px;">
+                <label for="reg-terms" style="display: inline-block;">
+                    <input type="checkbox" id="reg-terms" name="terms" required> I agree to the terms and conditions.
+                </label>
+            </div>
+            <button type="submit" class="submit-button">Register</button>
+        </form>
+        <div id="form-message" class="form-message"></div>
+    </div>
+    <script>
+    // Registration form interactivity
+    document.getElementById('registration-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var name = document.getElementById('reg-name').value.trim();
+        var email = document.getElementById('reg-email').value.trim();
+        var password = document.getElementById('reg-password').value.trim();
+        var role = document.getElementById('reg-role').value;
+        var terms = document.getElementById('reg-terms').checked;
+        var formMessage = document.getElementById('form-message');
+        if (!name || !email || !password || !role || !terms) {
+            formMessage.textContent = 'Please fill out all required fields and accept the terms.';
+            formMessage.style.color = '#d9534f';
+            return;
+        }
+        // Simple email format check
+        var emailPattern = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+        if (!emailPattern.test(email)) {
+            formMessage.textContent = 'Please enter a valid email address.';
+            formMessage.style.color = '#d9534f';
+            return;
+        }
+        formMessage.textContent = 'Registration successful! Welcome to Digital Hub.';
+        formMessage.style.color = '#43c6ac';
+        this.reset();
+    });
+    </script>
+</body>
+</html>

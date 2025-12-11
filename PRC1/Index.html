@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+<body>
+</body>
+    <header>
+        <h1>Digital Hub</h1>
+        <nav>
+            <a href="Index.html">Home</a>
+            <a href="registration.html">Register</a>
+            <a href="login.html">Login</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section style="text-align:center; margin-bottom:40px;">
+            <img src="images/business-person-using-laptop-multitasking-finish-daily-startup-tasks (1).jpg" alt="Digital Hub" class="controlled-size">
+            <h2 id="welcome">Welcome to Your Digital Hub</h2>
+            <p>Connect, learn, and grow with our community. Access resources, news, and support for your digital journey.</p>
+            <!-- Internal link to another section on this page -->
+            <a href="#community" title="Jump to Community Highlights">Go to Community Highlights</a>
+            <!-- Internal link to another page -->
+            <a href="contact.html" title="Contact Us page">Contact Us</a>
+            <!-- External link to a reputable website -->
+            <a href="https://www.wikipedia.org" target="_blank" title="Visit Wikipedia">Learn more on Wikipedia</a>
+        </section>
+        <section id="contact" style="max-width:500px; margin:40px auto; background:#fff; border-radius:10px; box-shadow:0 0 10px #007bff33; padding:30px;">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <div style="margin-bottom:15px; text-align:left;">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required style="width:100%; padding:8px;">
+                </div>
+                <div style="margin-bottom:15px; text-align:left;">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required style="width:100%; padding:8px;">
+                </div>
+                <div style="margin-bottom:15px; text-align:left;">
+                    <label for="phone">Phone:</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required style="width:100%; padding:8px;">
+                </div>
+                <div style="margin-bottom:15px; text-align:left;">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" required style="width:100%; padding:8px;">
+                </div>
+                <div style="margin-bottom:15px; text-align:left;">
+                    <label for="enquiry">Enquiry Type:</label>
+                    <select id="enquiry" name="enquiry" required style="width:100%; padding:8px;">
+                        <option value="general">General</option>
+                        <option value="support">Support</option>
+                        <option value="feedback">Feedback</option>
+                    </select>
+                </div>
+                <div style="margin-bottom:15px; text-align:left;">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required style="width:100%; padding:8px;"></textarea>
+                </div>
+                <button type="submit" style="width:100%; padding:10px; background:#007bff; color:#fff; border:none; border-radius:4px; font-size:16px;">Send Message</button>
+            </form>
+            <div id="formStatus" style="margin-top:15px; color:#007bff; font-weight:bold;"></div>
+        </section>
+        <section>
+            <h2>Latest News</h2>
+            <ul>
+                <li><strong>New Feature:</strong> Community Forums launched!</li>
+                <li><strong>Update:</strong> Resource library expanded with new tutorials.</li>
+                <li><strong>Event:</strong> Join our upcoming webinar on digital transformation.</li>
+            </ul>
+        </section>
+        <section>
+            <h2>ordered</h2>
+            <ol>
+                    <li>Guide
+                        <ul>
+                            <li>Beginner</li>
+                            <li>Advanced</li>
+                        </ul>
+                    </li>
+                    <li>Video Tutorials
+            <section>
+                            <li>Web Development</li>
+                            <li>Design</li>
+                        </ul>
+                    </li>
+                    <li>Support Center</li>
+            </ol>
+                <h3>unordered</h3>
+                <ul>
+                    <li>Community
+                        <ol>
+                            <li>Forums</li>
+                            <li>Events</li>
+                        </ol>
+                    </li>
+                    <li>Resources</li>
+                    <li>Help Desk</li>
+                </ul>
+        </section>
+        <section>
+            <h2>Community Highlights</h2>
+            <table>
+                <caption>Monthly Data</caption>
+                <thead>
+                    <tr>
+                        <th>Member</th>
+                        <th>Jan</th>
+                        <th>Feb</th>
+                        <th>Mar</th>
+                        <th>Apr</th>
+                        <th>May</th>
+                        <th>Jun</th>
+                        <th>Jul</th>
+                        <th>Aug</th>
+                        <th>Sep</th>
+                        <th>Oct</th>
+                        <th>Nov</th>
+                        <th>Dec</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Alice</td><td>120</td><td>110</td><td>115</td><td>130</td><td>140</td><td>125</td><td>135</td><td>145</td><td>150</td><td>155</td><td>160</td><td>165</td></tr>
+                    <tr><td>Bob</td><td>98</td><td>105</td><td>100</td><td>120</td><td>115</td><td>110</td><td>130</td><td>125</td><td>140</td><td>135</td><td>150</td><td>145</td></tr>
+                    <tr><td>Charlie</td><td>75</td><td>80</td><td>85</td><td>90</td><td>95</td><td>100</td><td>105</td><td>110</td><td>115</td><td>120</td><td>125</td><td>130</td></tr>
+                    <tr><td>Dana</td><td>88</td><td>92</td><td>96</td><td>100</td><td>104</td><td>108</td><td>112</td><td>116</td><td>120</td><td>124</td><td>128</td><td>132</td></tr>
+                    <tr><td>Eva</td><td>60</td><td>65</td><td>70</td><td>75</td><td>80</td><td>85</td><td>90</td><td>95</td><td>100</td><td>105</td><td>110</td><td>115</td></tr>
+                    <tr><td>Frank</td><td>140</td><td>145</td><td>150</td><td>155</td><td>160</td><td>165</td><td>170</td><td>175</td><td>180</td><td>185</td><td>190</td><td>195</td></tr>
+                    <tr><td>Grace</td><td>102</td><td>104</td><td>106</td><td>108</td><td>110</td><td>112</td><td>114</td><td>116</td><td>118</td><td>120</td><td>122</td><td>124</td></tr>
+                    <tr><td>Henry</td><td>77</td><td>79</td><td>81</td><td>83</td><td>85</td><td>87</td><td>89</td><td>91</td><td>93</td><td>95</td><td>97</td><td>99</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer style="text-align:center; margin-top:40px; color:#666;">
+        &copy; 2025 Digital Hub. All rights reserved.
+    </footer>
+    <script>
+    // Contact form interactivity
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('contactForm');
+        const status = document.getElementById('formStatus');
+        if(form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // Simple validation feedback
+                if(form.checkValidity()) {
+                    status.textContent = 'Thank you for contacting us! We will respond soon.';
+                    form.reset();
+                } else {
+                    status.textContent = 'Please fill out all required fields correctly.';
+                }
+            });
+        }
+    });
+    </script>
+</html>
